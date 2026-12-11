@@ -1,7 +1,28 @@
-# Assignment 1 — Divide and Conquer & Asymptotic Notations
+<div align="center">
 
-Author: Adilzhan Kuandykov, group SE-2526
-Repository: https://github.com/adilzhandev/assignment1-DAA (branch `main`, tag `v1.0`)
+# ⚡ Divide & Conquer Algorithms
+
+**MergeSort, QuickSort and QuickSelect with time, comparison and recursion-depth metrics.**
+
+Assignment 1 · *Design and Analysis of Algorithms* · Astana IT University
+
+![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-build-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Python](https://img.shields.io/badge/Python-plots-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![tests](https://img.shields.io/badge/tests-14-brightgreen?style=flat-square) ![report](https://img.shields.io/badge/report-included-red?style=flat-square&logo=readthedocs&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-DAA-A1?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-DAA-A1?style=flat-square)
+
+[What you need](#what-you-need) •
+[Build and run the tests](#build-and-run-the-tests) •
+[Run the benchmark](#run-the-benchmark) •
+[Make the plots](#make-the-plots) •
+[Project structure](#project-structure) •
+[How the requirements are covered](#how-the-requirements-are-covered)
+
+</div>
+
+---
 
 This project has three algorithms: MergeSort, QuickSort and QuickSelect.
 For every run it measures the time, the number of comparisons and the maximum
@@ -101,3 +122,11 @@ It uses the same partition method as QuickSort. After each partition it continue
 only in the part that contains position k, so it does not sort the whole array.
 It is iterative, so it uses O(1) extra memory. If the array is empty or k is out
 of range, it throws an `IllegalArgumentException` with a clear message.
+
+---
+
+<div align="center">
+
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
+
+</div>
