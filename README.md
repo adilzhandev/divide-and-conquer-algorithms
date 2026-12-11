@@ -11,7 +11,7 @@ Assignment 1 · *Design and Analysis of Algorithms* · Astana IT University
 ![JUnit](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-plots-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-![tests](https://img.shields.io/badge/tests-14-brightgreen?style=flat-square) ![report](https://img.shields.io/badge/report-included-red?style=flat-square&logo=readthedocs&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-DAA-A1?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-DAA-A1?style=flat-square)
+![tests](https://img.shields.io/badge/tests-14-brightgreen?style=flat-square) ![report](https://img.shields.io/badge/report-included-red?style=flat-square&logo=readthedocs&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/divide-and-conquer-algorithms?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/divide-and-conquer-algorithms?style=flat-square)
 
 [What you need](#what-you-need) •
 [Build and run the tests](#build-and-run-the-tests) •
