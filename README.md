@@ -123,10 +123,8 @@ only in the part that contains position k, so it does not sort the whole array.
 It is iterative, so it uses O(1) extra memory. If the array is empty or k is out
 of range, it throws an `IllegalArgumentException` with a clear message.
 
----
+## 👤 Author
 
-<div align="center">
+<img src="https://github.com/adilzhandev.png" width="40" align="left">
 
-**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
-
-</div>
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · Astana IT University
