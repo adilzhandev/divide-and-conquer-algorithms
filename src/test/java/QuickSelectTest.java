@@ -42,9 +42,9 @@ public class QuickSelectTest {
         Arrays.sort(sorted);
 
         assertEquals(sorted[0], QuickSelect.select(arr.clone(), 0, new Metrics()),
-                "k = 0 must give the minimum");
+                "k = 0 должен давать минимум");
         assertEquals(sorted[arr.length - 1], QuickSelect.select(arr.clone(), arr.length - 1, new Metrics()),
-                "k = n-1 must give the maximum");
+                "k = n-1 должен давать максимум");
     }
 
     @Test

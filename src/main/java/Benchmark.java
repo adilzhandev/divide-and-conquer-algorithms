@@ -21,7 +21,7 @@ public class Benchmark {
                 }
             }
         }
-        System.out.println("results.csv is ready");
+        System.out.println("results.csv готов");
     }
 
     private static void runAlgorithm(FileWriter writer, String algo, int n, String type) throws IOException {
@@ -49,7 +49,7 @@ public class Benchmark {
         System.out.printf(Locale.US, "%-12s %-11s n=%-8d %.3f ms%n", algo, type, n, times[medianIndex]);
     }
 
-    /** Index of the run whose time is the median of the RUNS runs. */
+    /** Индекс прогона, чьё время оказалось медианным среди RUNS прогонов. */
     private static int medianIndexOf(double[] times) {
         double[] sorted = times.clone();
         Arrays.sort(sorted);

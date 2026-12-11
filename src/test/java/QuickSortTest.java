@@ -32,7 +32,7 @@ public class QuickSortTest {
 
         int maxAllowedDepth = 2 * (int) (Math.log(n) / Math.log(2));
         assertTrue(metrics.getMaxDepth() <= maxAllowedDepth,
-                "Recursion depth " + metrics.getMaxDepth() + " exceeded the limit " + maxAllowedDepth);
+                "Глубина рекурсии " + metrics.getMaxDepth() + " превысила предел " + maxAllowedDepth);
     }
 
     @Test
@@ -50,7 +50,7 @@ public class QuickSortTest {
 
         int maxAllowedDepth = 2 * (int) (Math.log(n) / Math.log(2));
         assertTrue(metrics.getMaxDepth() <= maxAllowedDepth,
-                "3-way partition did not work: depth " + metrics.getMaxDepth());
+                "3-way partition не сработал: глубина " + metrics.getMaxDepth());
     }
 
     @Test
