@@ -1,7 +1,7 @@
-"""Строит три графика из results.csv.
+"""Builds three plots from results.csv.
 
-Запуск:  python3 scripts/plot_results.py
-Требует: matplotlib
+Run:      python3 scripts/plot_results.py
+Requires: matplotlib
 """
 import csv
 import math
@@ -45,7 +45,7 @@ def plot(rows, value_fn, title, ylabel, filename, logy=True):
     ax.set_xscale("log")
     if logy:
         ax.set_yscale("log")
-    ax.set_xlabel("n (логарифмическая шкала)")
+    ax.set_xlabel("n (log scale)")
     ax.set_ylabel(ylabel)
     ax.set_title(title)
     ax.grid(True, which="both", alpha=0.3)
@@ -54,7 +54,7 @@ def plot(rows, value_fn, title, ylabel, filename, logy=True):
     path = os.path.join(OUT, filename)
     fig.savefig(path, dpi=150)
     plt.close(fig)
-    print("сохранён", os.path.relpath(path, ROOT))
+    print("saved", os.path.relpath(path, ROOT))
 
 
 def ratio(d, algo):
@@ -69,11 +69,11 @@ def main():
     rows = load()
 
     plot(rows, lambda d: d[1],
-         "Время выполнения от размера входа", "время, мс (медиана из 5 прогонов)",
+         "Running time vs input size", "time, ms (median of 5 runs)",
          "time_vs_n.png")
 
     plot(rows, lambda d: d[3],
-         "Максимальная глубина рекурсии от размера входа", "max_depth",
+         "Maximum recursion depth vs input size", "max_depth",
          "depth_vs_n.png", logy=False)
 
     fig, ax = plt.subplots(figsize=(9, 5.5))
@@ -83,16 +83,16 @@ def main():
         ax.plot(ns, ys, color=COLORS[algo], marker=MARKERS[inp], linestyle=STYLES[inp],
                 markersize=5, linewidth=1.6, label=f"{algo} / {inp}")
     ax.set_xscale("log")
-    ax.set_xlabel("n (логарифмическая шкала)")
-    ax.set_ylabel("comparisons / (n·log₂n)  —  для QuickSelect: comparisons / n")
-    ax.set_title("Проверка Θ: отношение измеренной стоимости к ожидаемому росту")
+    ax.set_xlabel("n (log scale)")
+    ax.set_ylabel("comparisons / (n·log₂n)  —  QuickSelect: comparisons / n")
+    ax.set_title("Θ check: measured cost divided by expected growth")
     ax.grid(True, which="both", alpha=0.3)
     ax.legend(fontsize=8, ncol=3, loc="best")
     fig.tight_layout()
     path = os.path.join(OUT, "ratio_vs_n.png")
     fig.savefig(path, dpi=150)
     plt.close(fig)
-    print("сохранён", os.path.relpath(path, ROOT))
+    print("saved", os.path.relpath(path, ROOT))
 
 
 if __name__ == "__main__":

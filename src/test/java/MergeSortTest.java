@@ -65,8 +65,8 @@ public class MergeSortTest {
         MergeSort.sort(arr, metrics);
 
         assertArrayEquals(expected, arr);
-        assertTrue(metrics.getMaxDepth() > 1, "массив в 1000 элементов должен пройти через рекурсию, а не только через insertion sort");
-        assertTrue(metrics.getComparisons() > 0, "счётчик сравнений должен работать");
+        assertTrue(metrics.getMaxDepth() > 1, "a 1000-element array must go through recursion, not only insertion sort");
+        assertTrue(metrics.getComparisons() > 0, "the comparison counter must work");
     }
 
     private int[] generateRandomArray(int size) {

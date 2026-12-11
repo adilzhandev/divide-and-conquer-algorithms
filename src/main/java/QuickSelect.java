@@ -14,7 +14,7 @@ public class QuickSelect {
         metrics.startTimer();
         int lo = 0, hi = arr.length - 1;
 
-        // Алгоритм итеративный: он использует один кадр стека независимо от n.
+        // The algorithm is iterative: it uses one stack frame regardless of n.
         metrics.updateDepth(1);
 
         while (lo <= hi) {
